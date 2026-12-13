@@ -373,3 +373,5 @@ td { color: var(--muted); }
 .jump-concepts { margin-top: .38rem; }
 #key-concepts { scroll-margin-top: 1rem; }
 
+
+.ai-question{border:1px solid #7775;border-radius:8px;padding:12px;margin:8px 0}.ai-question summary{cursor:pointer;font-weight:600}.ai-question p{margin:12px 0 0}.ai-practice select{padding:8px;border-radius:6px;background:#252a42;color:#fff}.ai-practice [hidden]{display:none!important}
